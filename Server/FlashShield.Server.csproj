@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.2.1</Version>
+    <SptRoot Condition="'$(SptRoot)' == ''">$(G52_EFT_ROOT)\SPT_Runtime</SptRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Client\FlashShield.Core\G52.cs" Link="G52.cs" />
+    <Reference Include="$(SptRoot)\SPTarkov.Server.Core.dll;$(SptRoot)\SPTarkov.Common.dll;$(SptRoot)\SPTarkov.DI.dll;$(SptRoot)\SemanticVersioning.dll;$(SptRoot)\0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>

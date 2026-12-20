@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <Version>0.2.1</Version>
+    <EftManaged Condition="'$(EftManaged)' == ''">$(G52_EFT_ROOT)\EscapeFromTarkov_Data\Managed</EftManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../FlashShield.Core/FlashShield.Core.csproj" />
+    <Reference Include="Assembly-CSharp" HintPath="$(EftManaged)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(EftManaged)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AudioModule" HintPath="$(EftManaged)\UnityEngine.AudioModule.dll" Private="false" />
+  </ItemGroup>
+</Project>

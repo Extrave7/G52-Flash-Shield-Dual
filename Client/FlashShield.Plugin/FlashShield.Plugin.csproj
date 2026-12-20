@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <Version>0.7.0-rc.6</Version>
+    <OutputPath>$(MSBuildProjectDirectory)\bin\$(Configuration)\netstandard2.1\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);artifacts/**;obj/**;bin/**;Tests/**</DefaultItemExcludes>
+    <EftRoot Condition="'$(EftRoot)' == ''">$(G52_EFT_ROOT)</EftRoot>
+    <EftManaged Condition="'$(EftManaged)' == ''">$(EftRoot)\EscapeFromTarkov_Data\Managed</EftManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="WindowReload.bin" LogicalName="G52.WindowReload" />
+    <EmbeddedResource Include="MotionC.bin" LogicalName="G52.MotionC" />
+    <EmbeddedResource Include="GlassPatterns.bin" LogicalName="G52.GlassPatterns" />
+    <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(EftManaged)/UnityEngine.InputLegacyModule.dll" Private="false" />
+    <ProjectReference Include="../FlashShield.Core/FlashShield.Core.csproj" />
+    <ProjectReference Include="../FlashShield.Eft/FlashShield.Eft.csproj" />
+    <Reference Include="Assembly-CSharp" HintPath="$(EftManaged)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Sirenix.Serialization" HintPath="$(EftManaged)\Sirenix.Serialization.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(EftManaged)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(EftManaged)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AnimationModule" HintPath="$(EftManaged)\UnityEngine.AnimationModule.dll" Private="false" />
+    <Reference Include="UnityEngine.PhysicsModule" HintPath="$(EftManaged)\UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="UnityEngine.IMGUIModule" HintPath="$(EftManaged)\UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AudioModule" HintPath="$(EftManaged)\UnityEngine.AudioModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AssetBundleModule" HintPath="$(EftManaged)\UnityEngine.AssetBundleModule.dll" Private="false" />
+    <Reference Include="ItemComponent.Types" HintPath="$(EftManaged)\ItemComponent.Types.dll" Private="false" />
+    <Reference Include="Comfort" HintPath="$(EftManaged)\Comfort.dll" Private="false" />
+    <Reference Include="BepInEx" HintPath="$(EftRoot)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(EftRoot)\BepInEx\core\0Harmony.dll" Private="false" />
+    <Reference Include="Fika.Core" HintPath="$(EftRoot)\BepInEx\plugins\Fika\Fika.Core.dll" Private="false" />
+  </ItemGroup>
+</Project>
