@@ -2,7 +2,7 @@
 
 <img src="G52-Flash-Shield-Dual-Cover.png" alt="G52 Flash Shield Dual" width="280">
 
-**SPT 4.1.6 · 0.7.0-rc.6 · Experimental co-op with Fika 2.4.6**
+**SPT 4.1.6 · 0.7.0 · Experimental co-op with Fika 2.4.6**
 
 Push through a doorway behind a ballistic shield, fire a dedicated .45 pistol around its edge, or tilt the shield to aim and expose your head. Switch weapons and the stowed shield covers part of your back.
 
@@ -10,7 +10,7 @@ Push through a doorway behind a ballistic shield, fire a dedicated .45 pistol ar
 
 ## Install the playtest build
 
-1. Open **Releases** and download `FlashShield-G52-Dual-0.7.0-rc.6-SPT4.1.6.zip` under **Assets**. GitHub's automatic source archives lack the audio, Unity bundles and compiled plugins needed to play.
+1. Open **Releases** and download `FlashShield-G52-Dual-0.7.0-SPT4.1.6.zip` under **Assets**. GitHub's automatic source archives lack the audio, Unity bundles and compiled plugins needed to play.
 2. Close the game and server. Back up your profiles and use a test profile. For a combined installation, merge `BepInEx` and `SPT_Runtime` into the folder containing `EscapeFromTarkov.exe`.
 3. If the server is separate, install `SPT_Runtime/user/mods/FlashShield` in its active `user/mods` folder. Install the same client files on every PC, including the raid host. See the [installation and removal guide](README-G52.txt).
 4. Buy the **G52 Flash Shield** from Mechanic LL1 for **1 RUB**. Empty your pistol holster, equip the shield in a primary slot and bring USP .45 magazines and .45 ACP ammo.

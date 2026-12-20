@@ -3,7 +3,7 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
-    <Version>0.7.0-rc.6</Version>
+    <Version>0.7.0</Version>
     <OutputPath>$(MSBuildProjectDirectory)\bin\$(Configuration)\netstandard2.1\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <DefaultItemExcludes>$(DefaultItemExcludes);artifacts/**;obj/**;bin/**;Tests/**</DefaultItemExcludes>

@@ -19,7 +19,7 @@ public sealed record ModMetadata : IModMetadata
     public string Name { get; init; } = "FlashShield G52";
     public string Author { get; init; } = "Extrave";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("0.2.1");
+    public SemanticVersioning.Version Version { get; init; } = new("0.7.0");
     public SemanticVersioning.Range SptVersion { get; init; } = new("4.1.6");
     public bool HasPrepatcher { get; init; }
     public List<string>? Incompatibilities { get; init; }

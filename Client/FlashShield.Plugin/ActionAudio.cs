@@ -46,7 +46,7 @@ public sealed partial class Plugin
             Load(swings,ActionPcm.Melee+"Missed_0"+i);
             Load(hits,ActionPcm.Melee+"BodyFlesh_0"+i);
         }
-        Logger.LogInfo($"G52 0.7 RC6 audio: indoor={indoorShots.Count} outdoor={outdoorShots.Count} swing={swings.Count} body={hits.Count} flash={triggers.Count}/{bursts.Count}/{charging.Count}/{readySounds.Count}");
+        Logger.LogInfo($"G52 {Version} audio: indoor={indoorShots.Count} outdoor={outdoorShots.Count} swing={swings.Count} body={hits.Count} flash={triggers.Count}/{bursts.Count}/{charging.Count}/{readySounds.Count}");
         if (indoorShots.Count+outdoorShots.Count==0) return;
         harmony.Patch(AccessTools.DeclaredMethod(typeof(WeaponSoundPlayer),"FireBullet"),
             prefix:new HarmonyMethod(typeof(Plugin),nameof(EnterShot)),

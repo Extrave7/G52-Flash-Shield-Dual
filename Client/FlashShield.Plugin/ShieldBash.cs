@@ -71,7 +71,7 @@ public sealed partial class Plugin
         Hook(typeof(GamePlayerOwner),"TranslateCommand",nameof(BashInput),typeof(ECommand));
         Hook(typeof(KnifeCollider),"ManualUpdate",nameof(AllowMeleeContact));
         bashReady=true;
-        Logger.LogInfo("G52 0.7 RC6 shield bash: V, contact 429, hands busy, melee deflect, flash on active slot");
+        Logger.LogInfo($"G52 {Version} shield bash: V, contact 429, hands busy, melee deflect, flash on active slot");
     }
 
     private bool CanHold(Player p, Item? item) => bashReady && isActiveAndEnabled && p && IsLocal(p) &&

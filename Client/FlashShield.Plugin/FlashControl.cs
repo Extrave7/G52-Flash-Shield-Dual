@@ -67,7 +67,7 @@ public sealed partial class Plugin
         bool shot=Hook(gun,"Shot",nameof(BeginBlindShot),finalizer:nameof(FinishBlindShot));
         bool scatter=Hook(gun,"AdjustShotVectors",postfix:nameof(ScatterBlindShot));
         blindFireReady=shot && scatter;
-        Logger.LogInfo($"G52 0.7 RC6 flash AI: hooks={attached}/{attempted} blindFire={blindFireReady} auto={blindAutoReady}");
+        Logger.LogInfo($"G52 {Version} flash AI: hooks={attached}/{attempted} blindFire={blindFireReady} auto={blindAutoReady}");
     }
 
     private static BlindBot? Blind(Player? player)

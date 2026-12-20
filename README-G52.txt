@@ -1,4 +1,4 @@
-G52 Flash Shield Dual 0.7.0-rc.6 by Extrave
+G52 Flash Shield Dual 0.7.0 by Extrave
 SPT 4.1.6 | Optional co-op target: Fika 2.4.6 (experimental)
 
 FLASH WARNING
@@ -16,13 +16,13 @@ Use a test profile for co-op. All players should use the same release.
 - Every game client, including the raid host: merge BepInEx into the game
   directory. Check for BepInEx/plugins/FlashShield/FlashShield.Plugin.dll,
   both bundles and the Audio folder. Fika is a separate install for co-op.
-- Upgrading from a complete RC5 install using the small patch: merge its
-  BepInEx folder on every client. Keep your existing audio files and bundles.
+- Upgrading from a complete RC6 install with the small patch: update the
+  server and every client. Keep your existing audio files and bundles.
 - Coming from an old free-sidearm build: remove those shields on the old
   version first, or start a fresh test profile.
 
 Start the server and look for [G52] Ready: dedicated. The client should log
-G52 0.7 RC6 audio: indoor=3 outdoor=3 and 75/75 WAV in BepInEx/LogOutput.log.
+G52 0.7.0 audio: indoor=3 outdoor=3 and 75/75 WAV in BepInEx/LogOutput.log.
 For co-op also check Fika lifecycle=True on both clients.
 
 EQUIPMENT AND CONTROLS
